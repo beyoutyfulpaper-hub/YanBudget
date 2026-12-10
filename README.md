@@ -1,0 +1,2 @@
+# YanBudget
+My personal budget
